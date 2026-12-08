@@ -231,7 +231,7 @@ Then, per window group left, its folders that still exist (a missing one is name
 
 Every folder that did not open is named in a warning and counted at the end, with the advice to run the file again, which opens only what is missing.
 
-Restore files written before 7.0 always press Ctrl+T. Those written before 7.3 take the first tab with a new COM identity and do not check where a tab ended up, so after a crash one of their tabs can stay on This PC while another tab's folder is replaced. The compare window, which uses the module's code, has neither problem.
+Restore files written before 7.0 always press Ctrl+T. Those written before 7.3 take the first tab with a new COM identity and do not check where a tab ended up. After a crash, one of their tabs can then stay on This PC while another tab's folder is replaced. The compare window, which uses the module's code, has neither problem.
 
 ---
 
