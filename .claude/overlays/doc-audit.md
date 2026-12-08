@@ -16,7 +16,11 @@
 
 **Backticked identifiers**: the module defines its variables as `$script:Name`, while the docs write `$Name`; search for the bare name, or every module variable reads as missing.
 
-**Long sentences**: count per line, outside fences, splitting on `.`, `!` or `?` followed by a space. Joining lines first also counts list items that end without a full stop, which are not sentences.
+**Wording sweeps**: `py -3 .claude/doc-sweep.py <last pass's commit>` runs the narration, stale-status and long-sentence sweeps over every line added since, uncommitted edits included.
+
+**Long sentences**: count per line, outside fences, splitting on `.`, `!` or `?` followed by a space. Joining lines first also counts list items that end without a full stop, which are not sentences. A bold lead ending `.**` is not split from the sentence after it, so such a line can read as one long sentence when it is two.
+
+**Folder and window counts**: figures from the maintainer's own sessions (how many windows, tabs or folders were open) are private measurements; the docs and the commit messages give test figures only.
 
 **Queue**: none kept; `_tmp/` is the maintainer's drop folder.
 
